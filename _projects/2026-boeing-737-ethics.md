@@ -1,12 +1,8 @@
 ---
 layout: project
 title: An Ethical Analysis of the Boeing 737 MAX
-description:  
-technologies: 
 image:
 ---
-# An Ethical Analysis of the Boeing 737 MAX
-
 ## Background
 In 2019, a Boeing 737 MAX 8 crashed in Ethiopia, killing all 157 people on board. The tragedy would have been unprecedented in modern commercial aviation if the same event had not occurred months before, in 2018, when a Boeing 737 MAX 8 crashed into the Java Sea. 189 people were killed [1, pp. 2-3].
 
