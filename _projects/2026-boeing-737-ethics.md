@@ -5,16 +5,16 @@ description:
 technologies: 
 image:
 ---
-An Ethical Analysis of the Boeing 737 MAX
+# An Ethical Analysis of the Boeing 737 MAX
 
-Background
+## Background
 In 2019, a Boeing 737 MAX 8 crashed in Ethiopia, killing all 157 people on board. The tragedy would have been unprecedented in modern commercial aviation if the same event had not occurred months before, in 2018, when a Boeing 737 MAX 8 crashed into the Java Sea. 189 people were killed [1, pp. 2-3].
 
 The technical cause of these fatalities was a flawed flight-control system named the Maneuvering Characteristics Augmentation System (MCAS). Because the MAX’s larger engines were mounted further forward than on the preceding 737 Next Generation, the aircraft tended to pitch its nose up at high angles of attack [1, pp. 3-4]. MCAS was adopted from a Boeing military tanker to correct this by automatically pushing the nose down [3, p. 3; 1, p. 4]. However, the tanker version used input from two angle of attack (AOA) sensors, while the MAX relied on just one [2, p. 12]. During development, Boeing also expanded MCAS’s capability and range [2, p. 20]. Most critically, pilots were not told MCAS existed, as references to it were removed from flight manuals [2, p. 21]. In both crashes, that single sensor sent erroneous data, causing MCAS to repeatedly drive the nose down while pilots had little ability to understand or counter a system they didn’t know about [1, p. 7].
 
 MCAS was the immediate cause of the crashes, but it was only a symptom of the many failures and ethical problems that arose during the rushed design and certification of the Boeing 737 MAX 8. Inadequate FAA oversight, management pressure to compete with Airbus, and diffusion of responsibility all contributed to creating and approving an aircraft that was unsafe to fly.
 
-Ethical Analysis
+## Ethical Analysis
 This case raised many questions regarding individual responsibility, accountability, public safety and transparency, and corporate culture. These were narrowed to three key questions, chosen because they encompass the aircraft’s design, certification, and post-crash response, instead of focusing on a single engineering decision.
 
 Firstly, should pilot input carry greater weight in the certification process, with approval requiring sign-off from both engineers and the pilots who test the aircraft in simulation? In 2012, a Boeing test pilot flying a MAX simulator experienced a “catastrophic event” when MCAS activated, stating that he could have lost the airplane in real flight [3, p. 3]. Boeing continued development regardless, and Mark Forkner, the chief technical pilot, later emailed the FAA to remove MCAS from the pilot manuals [3, p. 3]. Boeing’s safety analysis assumed pilots would recognize and counter an unintended MCAS activation in under 4 seconds, and that a reaction slower than 10 seconds would be catastrophic [2, p. 21]. However, Boeing never tested how pilots would respond to MCAS activation combined with other alarms [1, pp. 7-8]. 
@@ -33,12 +33,12 @@ Lastly, after the Lion Air crash, should Boeing have recommended, and the FAA or
 
 A more serious and timely response to the first crash would have likely prevented the second. The 737 MAX should have been grounded until MCAS was fixed. Under Canon 1, engineers faced a difficult balance between speed and accuracy. A rushed fix could introduce new risks, but waiting left passengers exposed to the existing danger. Grounding would have addressed this concern by removing the time pressure, allowing for a careful fix. Once a design flaw has contributed to a fatal accident, public safety must take precedence over commercial and schedule pressures. Grounding would have also set a precedent that regulators act on known risks rather than risking a repeat tragedy.
 
-Conclusion
+## Conclusion
 The 737 MAX 8 crashes were not a result of a single engineering error but of a system that allowed known errors to be overlooked and approved. Test pilots should have shared sign-off authority over flight manuals and assumptions about pilot response; engineers with evidence of MCAS's risks had a duty to raise them; and the MAX should have been grounded after the first crash. However, corporate constraints prevented these ideal actions. Engineers faced pressure from leadership to meet deadlines set by competition with Airbus. They also worked in a system that diffused responsibility and knowledge across Boeing and the FAA, making it difficult for any one person to gather evidence or take responsibility. The FAA-Boeing relationship itself was flawed, allowing knowledge to be easily obscured or misrepresented.
 
 Preventing similar failures requires changing not only Boeing’s culture, but a culture common in corporate America that rewards profit and financial growth over public safety. Employees are directly or indirectly taught to stay quiet about concerns. In this case, engineers and pilots need ethics training and a trusted reporting system to make speaking up more common and safe. Managers who override safety concerns must be held accountable through demotions or job loss. Key decisions should require multiple people to sign off rather than hierarchical approval. The FAA must also strengthen its certification process, preventing excessive delegation to Boeing and other companies. The Boeing 737 MAX showed that meeting regulations was only the bare minimum. Engineers are responsible for how their technology functions in the real world.
   
-References
+## References
 [1] National Transportation Safety Board, Assumptions Used in the Safety Assessment Process and the Effects of Multiple Alerts and Indications on Pilot Performance, Safety Recommendation Report ASR-19-01, Sept. 19, 2019.
 
 [2] U.S. Department of Transportation, Office of Inspector General, Timeline of Activities Leading to the Certification of the Boeing 737 MAX 8 Aircraft and Actions Taken After the October 2018 Lion Air Accident, Report No. AV2020037, June 29, 2020.
