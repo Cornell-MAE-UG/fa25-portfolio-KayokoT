@@ -12,7 +12,7 @@ Our four-person team designed the blades for a small three-bladed wind turbine. 
 
 ## Design Process
 
-We used the full 6-inch blade length and a cambered NACA 4412 airfoil for high lift at low angles of attack. The blade twists along its length so each section meets the wind at its most efficient angle of attack (~5.5 degrees). We chose to linearly taper the blade for ease of manufacturing, though at the expense of power. We targeted a tip speed ratio of 5, an operating speed of about 1,300 RPM. A MATLAB blade element momentum (BEM) model predicted torque, power, and maximum speed, and a stress check confirmed the blades were strong enough. The blades were 3D printed in Accura 25 resin.
+We used the full 6-inch blade length and a cambered NACA 4412 airfoil for high lift at low angles of attack. The blade twists along its length so each section meets the wind at its most efficient angle of attack (~5.5 degrees). We chose to linearly taper the blade for ease of manufacturing, though at the expense of power. We targeted a tip speed ratio of 5, an operating speed of about 1,300 RPM. A MATLAB blade element momentum (BEM) model predicted torque, power, and maximum speed, and a bending stress calculation showed the blades had a safety factor of about 56.The blades were 3D printed in Accura 25 resin.
 
 ## Testing Summary
 
